@@ -1,0 +1,2 @@
+-- first script
+-- checking if data persist
